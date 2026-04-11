@@ -1,0 +1,476 @@
+/* Responsive Design for Slider */
+@media screen and (max-width: 768px) {
+  .slider-container {
+    height: 350px;
+    gap: 10px;
+    padding: 0 15px;
+  }
+
+  .slider-item {
+    flex: 0.6;
+  }
+
+  .slider-item:hover {
+    flex: 3;
+  }
+
+  .slider-content {
+    padding: 1.5rem 1rem 1rem;
+  }
+
+  .slider-content h3 {
+    font-size: 1.2rem;
+  }
+
+  .services-details {
+    padding: 4rem 1.5rem;
+  }
+
+  .services-details h2 {
+    font-size: 2.2rem;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .service-card {
+    padding: 2rem 1.5rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .slider-container {
+    height: 300px;
+    gap: 8px;
+    padding: 0 10px;
+  }
+
+  .slider-item {
+    flex: 0.5;
+  }
+
+  .slider-item:hover {
+    flex: 4;
+  }
+
+  .slider-content h3 {
+    font-size: 1rem;
+  }
+
+  .slider-content p {
+    font-size: 0.8rem;
+  }
+
+  .services-details {
+    padding: 3rem 1rem;
+  }
+
+  .services-details h2 {
+    font-size: 1.8rem;
+  }
+
+  .section-subtitle {
+    font-size: 1rem;
+  }
+}
+
+/* Responsive Design Pricing Section */
+@media screen and (max-width: 768px) {
+  .pricing-section {
+    padding: 4rem 1.5rem;
+  }
+
+  .section-title {
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+  }
+
+  .pricing-container {
+    padding: 2rem 1.5rem;
+    margin-bottom: 3rem;
+  }
+
+  .logo-container {
+    padding: 0.8rem 2rem;
+  }
+
+  .logo {
+    font-size: 1.2rem;
+  }
+
+  .pricing-plans {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .pricing-plans .advance {
+    grid-column: 1;
+  }
+
+  .pricing-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .plan-header h3 {
+    font-size: 1.5rem;
+  }
+
+  .price {
+    font-size: 1.8rem;
+  }
+
+  .advance-features {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .advance-features .plan-features li {
+    font-size: 1rem;
+    padding-left:  2rem !important;
+    padding-right: 1rem !important;
+  }
+
+  .index-title {
+    font-size: 1.6rem;
+  }
+
+  .index-features {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+  }
+
+  .index-item {
+    padding: 1rem 0.8rem;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .pricing-section {
+    padding: 3rem 1rem;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  .pricing-container {
+    padding: 1.5rem 1rem;
+    border-radius: 15px;
+  }
+
+  .logo-container {
+    padding: 0.6rem 1.5rem;
+  }
+
+  .logo {
+    font-size: 1rem;
+  }
+
+  .pricing-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .plan-header h3 {
+    font-size: 1.3rem;
+  }
+
+  .price {
+    font-size: 1.5rem;
+  }
+
+  .plan-features li {
+    font-size: 0.85rem;
+    padding: 0.5rem 0 0.5rem 2rem;
+    padding-right: 1rem;
+    line-height: 1.5;
+    word-break: break-word;
+  }
+
+
+
+   .plan-features li::before {
+    left: 0.8rem; 
+    font-size: 1.1rem;
+  }
+
+
+    .plan-features li:hover {
+    padding-left: 2.1rem; 
+    padding-right: 1.1rem;
+  }
+
+
+  .advance-features {
+    gap: 0.5rem;
+  }
+
+  .advance-features .plan-features li {
+    font-size: 0.85rem;
+    padding: 0.5rem 0 0.5rem 1.5rem;
+    padding-right: 1rem;
+  }
+
+  .index-features {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Responsive Design for Flyers */
+@media screen and (max-width: 1024px) {
+  .flyers-plans {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 1.5rem;
+  }
+
+  .flyers-plans .flyer-card:last-child {
+    grid-column: 1 / -1;
+    /* max-width: 400px;
+    margin: 0 auto; */
+    width: 100%;
+    max-width: none;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .flyers-container {
+    margin-top: 4rem;
+  }
+
+  .flyers-plans {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .flyers-plans .flyer-card:last-child {
+    grid-column: 1;
+    max-width: none;
+    width: 100%;
+  }
+
+  .flyer-card {
+    padding: 1.8rem 1.5rem;
+  }
+
+  .flyers-plans .plan-header h3 {
+    font-size: 1.5rem;
+  }
+
+  .flyers-plans .price {
+    font-size: 1.8rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .flyer-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .flyers-plans .plan-features li {
+    font-size: 0.9rem;
+    padding-left: 2rem;
+    padding-right: 1rem;
+  }
+}
+
+/* Mobile adjustments for thumbnail logo */
+@media screen and (max-width: 768px) {
+  .thumbnail-logo {
+    padding: 0.8rem 3rem;
+    min-width: 250px;
+  }
+  
+  .thumbnail-logo-text {
+    font-size: 1.3rem; 
+    letter-spacing: 1.8px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .thumbnail-logo {
+    padding: 0.7rem 2.5rem; 
+    min-width: 220px;
+  }
+  
+  .thumbnail-logo-text {
+    font-size: 1.1rem; 
+    letter-spacing: 1.5px;
+  }
+}
+
+/* For very small screens */
+@media screen and (max-width: 380px) {
+  .thumbnail-logo {
+    padding: 0.6rem 2rem;
+    min-width: 200px;
+  }
+  
+  .thumbnail-logo-text {
+    font-size: 1rem;
+    letter-spacing: 1px;
+  }
+}
+
+/* Responsive Table Pricing Table*/
+@media screen and (max-width: 1024px) {
+  .pricing-table {
+    font-size: 0.9rem;
+  }
+
+  .pricing-table th {
+    padding: 1rem 0.6rem;
+    font-size: 0.8rem;
+  }
+
+  .pricing-table td {
+    padding: 0.8rem 0.6rem;
+  }
+
+  .pricing-table th:nth-child(4) {
+    font-size: 0.75rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .table-container {
+    margin: 1rem -0.5rem;
+    border-radius: 10px;
+  }
+
+  .pricing-table {
+    min-width: 700px;
+    font-size: 0.85rem;
+  }
+
+  .pricing-table th {
+    padding: 0.8rem 0.4rem;
+    font-size: 0.75rem;
+  }
+
+  .pricing-table td {
+    padding: 0.7rem 0.4rem;
+  }
+
+  .pricing-table td:nth-child(5) {
+    font-size: 1rem;
+  }
+
+  .pricing-table th:nth-child(4) {
+    font-size: 0.7rem;
+    padding: 0.7rem 0.3rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .table-container {
+    margin: 1rem -1rem;
+  }
+
+  .pricing-table {
+    min-width: 650px;
+  }
+
+  .pricing-table th {
+    padding: 0.7rem 0.3rem;
+    font-size: 0.7rem;
+  }
+
+  .pricing-table td {
+    padding: 0.6rem 0.3rem;
+    font-size: 0.8rem;
+  }
+
+  .pricing-table td:nth-child(5) {
+    font-size: 0.9rem;
+  }
+}
+
+/* Responsive Design for SEO Packages */
+@media screen and (max-width: 1024px) {
+  .seo-features {
+    max-height: 400px;
+  }
+
+  .seo-features .plan-features li {
+    font-size: 0.8rem;
+  }
+
+  .feature-category h4 {
+    color: #d469ff;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.8rem;
+    padding-bottom: 0.3rem;
+    border-bottom: 1px solid rgba(212, 105, 255, 0.3);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .seo-features {
+    max-height: 350px;
+  }
+
+  .seo-package .pricing-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .seo-features .plan-features li {
+    font-size: 0.82rem;
+    padding: 0.5rem 0 0.5rem 2.2rem !important;
+    padding-right: 1rem !important;
+    line-height: 1.5rem;
+  }
+
+   .seo-features .plan-features li::before {
+    left: 1rem !important; /* Move tick further left */
+    font-size: 0.8rem;
+  }
+
+  .seo-features .plan-features li:hover {
+    padding-left: 2.3rem !important;
+    padding-right: 1.2rem !important;
+  }
+
+  .feature-category {
+    margin-bottom: 1rem;
+  }
+
+  .feature-category h4 {
+    font-size: 0.8rem;
+    margin-bottom: 0.6rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .seo-features {
+    max-height: 300px;
+  }
+
+  .seo-features .plan-features li {
+    font-size: 0.78rem;
+    padding: 0.5rem 0 0.5rem 2.5rem !important; 
+    padding-right: 1rem !important;
+    line-height: 1.5;
+    word-break: break-word;
+  }
+
+  .seo-features .plan-features li::before {
+    left: 1.2rem !important;
+    font-size: 0.75rem;
+  }
+
+  .seo-features .plan-features li:hover {
+    padding-left: 2.6rem !important;
+    padding-right: 1.2rem !important;
+  }
+
+  .feature-category h4 {
+    font-size: 0.78rem;
+  }
+}

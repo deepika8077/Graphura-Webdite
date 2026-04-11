@@ -1,0 +1,319 @@
+@media (max-width: 768px) {
+    .content {
+        padding: 2.5rem 1.5rem;
+        margin: 1rem auto;
+        border-radius: 15px;
+    }
+    
+    .main-title {
+        font-size: 2.5rem;
+        letter-spacing: 2px;
+    }
+    
+    .subtitle {
+        font-size: 1.1rem;
+        letter-spacing: 1px;
+    }
+    
+    .text-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .terms-content p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .content {
+        padding: 2rem 1rem;
+    }
+    
+    .main-title {
+        font-size: 2rem;
+        letter-spacing: 1px;
+    }
+    
+    .main-title::after {
+        width: 60px;
+    }
+    
+    .text-card {
+        padding: 1.5rem 1rem;
+    }
+}
+
+/* Responsive Design for Definitions */
+@media screen and (max-width: 768px) {
+    .definitions-content {
+        gap: 1.5rem;
+    }
+
+      .definitions-row {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .definition-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .definition-header h3 {
+        font-size: 1.5rem;
+    }
+    
+    .definition-body p {
+        font-size: 1rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .definition-card {
+        padding: 1.5rem 1rem;
+    }
+    
+    .definition-header h3 {
+        font-size: 1.3rem;
+    }
+    
+    .definition-body p {
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+}
+
+
+/* Responsive Design for Client Responsibilities */
+@media screen and (max-width: 768px) {
+    .client-responsibilities-content {
+        gap: 1.5rem;
+    }
+
+    .client-row {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .responsibility-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .responsibility-header h3 {
+        font-size: 1.5rem;
+    }
+    
+    .responsibility-body p {
+        font-size: 1rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .responsibility-card {
+        padding: 1.5rem 1rem;
+    }
+    
+    .responsibility-header h3 {
+        font-size: 1.3rem;
+    }
+    
+    .responsibility-body p {
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+}
+
+/* Responsive Design for Payment Terms */
+@media screen and (max-width: 768px) {
+    .payment-terms-content {
+        gap: 1.5rem;
+    }
+
+    .payment-row {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .payment-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .payment-header h3 {
+        font-size: 1.5rem;
+    }
+    
+    .payment-body p,
+    .payment-body ul {
+        font-size: 1rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .payment-card {
+        padding: 1.5rem 1rem;
+    }
+    
+    .payment-header h3 {
+        font-size: 1.3rem;
+    }
+    
+    .payment-body p,
+    .payment-body ul {
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+}
+
+/* Responsive Design for Confidentiality */
+@media screen and (max-width: 768px) {
+    .confidentiality-content {
+        gap: 1.5rem;
+    }
+
+    .confidentiality-row {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .confidentiality-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .confidentiality-header h3 {
+        font-size: 1.5rem;
+    }
+    
+    .confidentiality-body p {
+        font-size: 1rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .confidentiality-card {
+        padding: 1.5rem 1rem;
+    }
+    
+    .confidentiality-header h3 {
+        font-size: 1.3rem;
+    }
+    
+    .confidentiality-body p {
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+}
+
+
+/* Responsive Design for Term and Termination */
+@media screen and (max-width: 768px) {
+    .termination-content {
+        gap: 1.5rem;
+    }
+
+    .termination-row {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .termination-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .termination-header h3 {
+        font-size: 1.5rem;
+    }
+    
+    .termination-body p,
+    .termination-body ul {
+        font-size: 1rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .termination-card {
+        padding: 1.5rem 1rem;
+    }
+    
+    .termination-header h3 {
+        font-size: 1.3rem;
+    }
+    
+    .termination-body p,
+    .termination-body ul {
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+}
+
+
+/* Responsive Design for Indemnification */
+@media screen and (max-width: 768px) {
+    .indemnification-content {
+        gap: 1.5rem;
+    }
+    
+    .indemnification-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .indemnification-header h3 {
+        font-size: 1.5rem;
+    }
+    
+    .indemnification-body p {
+        font-size: 1rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .indemnification-card {
+        padding: 1.5rem 1rem;
+    }
+    
+    .indemnification-header h3 {
+        font-size: 1.3rem;
+    }
+    
+    .indemnification-body p {
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+}
+
+/* Responsive Design for Miscellaneous */
+@media screen and (max-width: 768px) {
+    .miscellaneous-content {
+        gap: 1.5rem;
+    }
+
+    .miscellaneous-row {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .miscellaneous-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .miscellaneous-header h3 {
+        font-size: 1.5rem;
+    }
+    
+    .miscellaneous-body p {
+        font-size: 1rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .miscellaneous-card {
+        padding: 1.5rem 1rem;
+    }
+    
+    .miscellaneous-header h3 {
+        font-size: 1.3rem;
+    }
+    
+    .miscellaneous-body p {
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+}

@@ -1,0 +1,934 @@
+.content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    text-align: center;
+    background: black;
+    margin: 4rem auto;
+    border-radius: 20px;
+    /* box-shadow: 0 20px 60px rgba(79, 28, 93, 0.3); */
+    position: relative;
+    overflow: hidden;
+}
+
+.content::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #4f1c5d, #d469ff, #5f2973);
+    animation: shimmer 3s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+    0%, 100% { opacity: 0.7; }
+    50% { opacity: 1; }
+}
+
+.header-animation {
+    position: relative;
+    margin-bottom: 3rem;
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.title-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.main-title {
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, #4f1c5d 0%, #5f2973 30%, #d469ff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    position: relative;
+    display: inline-block;
+    align-items: center;
+     text-shadow: 0 0 30px rgba(212, 105, 255, 0.3);
+}
+
+.main-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background: linear-gradient(90deg, #4f1c5d, #d469ff);
+    border-radius: 2px;
+}
+
+.subtitle-wrapper {
+    display: inline-block;
+    position: relative;
+ }  
+
+.subtitle {
+    font-size: 1.4rem;
+    color: #d469ff;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    position: relative;
+    padding: 0 20px;
+}
+
+.subtitle::before,
+.subtitle::after {
+    /* content: '✦'; */
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #d469ff;
+    font-size: 0.8rem;
+}
+
+.subtitle::before { left: 0; }
+.subtitle::after { right: 0; }
+
+.last-updated {
+    margin-bottom: 3rem;
+}
+
+.update-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, rgba(79, 28, 93, 0.3), rgba(95, 41, 115, 0.2));
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 25px;
+    border: 1px solid rgba(212, 105, 255, 0.3);
+    backdrop-filter: blur(10px);
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+}
+
+
+.terms-content {
+    text-align: center;
+    line-height: 1.8;
+    cursor: pointer;
+}
+
+.text-card {
+    /* background: linear-gradient(135deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02)); */
+    padding: 2.5rem;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    /* box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3); */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-bottom: 5rem;
+}
+
+.text-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(79, 28, 93, 0.4);
+}
+
+.terms-content p {
+    margin-bottom: 0;
+    font-size: 1.1rem;
+    color: #e0e0e0;
+    text-align: center;
+}
+
+/* Floating animation */
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+
+.header-animation {
+    animation: float 6s ease-in-out infinite;
+}
+
+/* Glow effect */
+.main-title {
+    text-shadow: 0 0 30px rgba(212, 105, 255, 0.3);
+}
+
+/* Definitions Section Styles */
+.definitions-container {
+    max-width: 900px;
+    margin-top: 3rem;
+}
+
+.definitions-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.definitions-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.definitions-row:last-child {
+    grid-template-columns: 1fr;
+}
+
+.definition-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 2.5rem 2rem;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.definition-card.full-width {
+    grid-column: 1 / -1;
+}
+
+.definition-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, 
+        transparent, 
+        rgba(79, 28, 93, 0.2), 
+        rgba(95, 41, 115, 0.4), 
+        rgba(212, 105, 255, 0.2), 
+        transparent);
+    transition: left 0.6s ease;
+}
+
+.definition-card:hover::before {
+    left: 100%;
+}
+
+.definition-card:hover {
+    transform: translateY(-5px);
+    border-color: #d469ff;
+    box-shadow: 
+        0 10px 30px rgba(79, 28, 93, 0.3),
+        0 0 0 1px rgba(212, 105, 255, 0.1),
+        inset 0 0 20px rgba(212, 105, 255, 0.1);
+    background: linear-gradient(135deg, 
+        rgba(79, 28, 93, 0.1) 0%, 
+        rgba(95, 41, 115, 0.2) 50%, 
+        rgba(212, 105, 255, 0.1) 100%);
+}
+
+.definition-header {
+    text-align: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: -0.5rem !important;
+}
+
+.definition-header h3 {
+    font-size: 1.8rem;
+    background: linear-gradient(135deg, #e0e0e0 0%, #ffffff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.definition-body {
+    text-align: center;
+    margin-bottom: -1.3rem !important;
+}
+
+.definition-body p,
+.definition-body ul {
+    color: #cccccc;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin: 0;
+    transition: all 0.3s ease;
+}
+
+.definition-body ul {
+    text-align: left;
+    padding-left: 1rem;
+}
+
+.definition-body li {
+    margin-bottom: 0.8rem;
+}
+
+.definition-body li:last-child {
+    margin-bottom: 0;
+}
+
+.definition-card:hover .definition-body p {
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+
+/* Client Responsibilities Section Styles */
+.client-responsibilities-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.client-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.responsibility-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 2.5rem 2rem;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.responsibility-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, 
+        transparent, 
+        rgba(79, 28, 93, 0.2), 
+        rgba(95, 41, 115, 0.4), 
+        rgba(212, 105, 255, 0.2), 
+        transparent);
+    transition: left 0.6s ease;
+}
+
+.responsibility-card:hover::before {
+    left: 100%;
+}
+
+.responsibility-card:hover {
+    transform: translateY(-5px);
+    border-color: #d469ff;
+    box-shadow: 
+        0 10px 30px rgba(79, 28, 93, 0.3),
+        0 0 0 1px rgba(212, 105, 255, 0.1),
+        inset 0 0 20px rgba(212, 105, 255, 0.1);
+    background: linear-gradient(135deg, 
+        rgba(79, 28, 93, 0.1) 0%, 
+        rgba(95, 41, 115, 0.2) 50%, 
+        rgba(212, 105, 255, 0.1) 100%);
+}
+
+.responsibility-header {
+    text-align: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: -0.5rem !important;
+}
+
+.responsibility-header h3 {
+    font-size: 1.8rem;
+    background: linear-gradient(135deg, #e0e0e0 0%, #ffffff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.responsibility-body {
+    text-align: center;
+    margin-bottom: -1.3rem !important;
+}
+
+.responsibility-body p {
+    color: #cccccc;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin: 0;
+    transition: all 0.3s ease;
+}
+
+.responsibility-card:hover .responsibility-body p {
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+/* Payment Terms Section Styles */
+.payment-terms-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.payment-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.payment-row:last-child {
+    grid-template-columns: 1fr;
+}
+
+.payment-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 2.5rem 2rem;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.payment-card.full-width {
+    grid-column: 1 / -1;
+}
+
+.payment-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, 
+        transparent, 
+        rgba(79, 28, 93, 0.2), 
+        rgba(95, 41, 115, 0.4), 
+        rgba(212, 105, 255, 0.2), 
+        transparent);
+    transition: left 0.6s ease;
+}
+
+.payment-card:hover::before {
+    left: 100%;
+}
+
+.payment-card:hover {
+    transform: translateY(-5px);
+    border-color: #d469ff;
+    box-shadow: 
+        0 10px 30px rgba(79, 28, 93, 0.3),
+        0 0 0 1px rgba(212, 105, 255, 0.1),
+        inset 0 0 20px rgba(212, 105, 255, 0.1);
+    background: linear-gradient(135deg, 
+        rgba(79, 28, 93, 0.1) 0%, 
+        rgba(95, 41, 115, 0.2) 50%, 
+        rgba(212, 105, 255, 0.1) 100%);
+}
+
+.payment-header {
+    text-align: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: -0.5rem !important;
+}
+
+.payment-header h3 {
+    font-size: 1.8rem;
+    background: linear-gradient(135deg, #e0e0e0 0%, #ffffff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.payment-body {
+    text-align: center;
+    margin-bottom: -1.3rem !important;
+}
+
+.payment-body p,
+.payment-body ul {
+    color: #cccccc;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin: 0;
+    transition: all 0.3s ease;
+}
+
+.payment-body ul {
+    text-align: left;
+    padding-left: 1rem;
+}
+
+.payment-body li {
+    margin-bottom: 0.8rem;
+}
+
+.payment-body li:last-child {
+    margin-bottom: 0;
+}
+
+.payment-card:hover .payment-body p,
+.payment-card:hover .payment-body ul {
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+
+/* Confidentiality Section Styles */
+.confidentiality-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.confidentiality-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.confidentiality-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 2.5rem 2rem;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.confidentiality-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, 
+        transparent, 
+        rgba(79, 28, 93, 0.2), 
+        rgba(95, 41, 115, 0.4), 
+        rgba(212, 105, 255, 0.2), 
+        transparent);
+    transition: left 0.6s ease;
+}
+
+.confidentiality-card:hover::before {
+    left: 100%;
+}
+
+.confidentiality-card:hover {
+    transform: translateY(-5px);
+    border-color: #d469ff;
+    box-shadow: 
+        0 10px 30px rgba(79, 28, 93, 0.3),
+        0 0 0 1px rgba(212, 105, 255, 0.1),
+        inset 0 0 20px rgba(212, 105, 255, 0.1);
+    background: linear-gradient(135deg, 
+        rgba(79, 28, 93, 0.1) 0%, 
+        rgba(95, 41, 115, 0.2) 50%, 
+        rgba(212, 105, 255, 0.1) 100%);
+}
+
+.confidentiality-header {
+    text-align: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: -0.5rem !important;
+}
+
+.confidentiality-header h3 {
+    font-size: 1.8rem;
+    background: linear-gradient(135deg, #e0e0e0 0%, #ffffff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.confidentiality-body {
+    text-align: center;
+    margin-bottom: -1.3rem !important;
+}
+
+.confidentiality-body p {
+    color: #cccccc;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin: 0;
+    transition: all 0.3s ease;
+}
+
+.confidentiality-card:hover .confidentiality-body p {
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+
+/* Term and Termination Section Styles */
+.termination-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.termination-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.termination-row:first-child {
+    grid-template-columns: 1fr;
+}
+
+.termination-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 2.5rem 2rem;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.termination-card.full-width {
+    grid-column: 1 / -1;
+}
+
+.termination-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, 
+        transparent, 
+        rgba(79, 28, 93, 0.2), 
+        rgba(95, 41, 115, 0.4), 
+        rgba(212, 105, 255, 0.2), 
+        transparent);
+    transition: left 0.6s ease;
+}
+
+.termination-card:hover::before {
+    left: 100%;
+}
+
+.termination-card:hover {
+    transform: translateY(-5px);
+    border-color: #d469ff;
+    box-shadow: 
+        0 10px 30px rgba(79, 28, 93, 0.3),
+        0 0 0 1px rgba(212, 105, 255, 0.1),
+        inset 0 0 20px rgba(212, 105, 255, 0.1);
+    background: linear-gradient(135deg, 
+        rgba(79, 28, 93, 0.1) 0%, 
+        rgba(95, 41, 115, 0.2) 50%, 
+        rgba(212, 105, 255, 0.1) 100%);
+}
+
+.termination-header {
+    text-align: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: -0.5rem !important;
+}
+
+.termination-header h3 {
+    font-size: 1.8rem;
+    background: linear-gradient(135deg, #e0e0e0 0%, #ffffff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.termination-body {
+    text-align: center;
+    margin-bottom: -1.3rem !important;
+}
+
+.termination-body p,
+.termination-body ul {
+    color: #cccccc;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin: 0;
+    transition: all 0.3s ease;
+}
+
+.termination-body ul {
+    text-align: left;
+    padding-left: 1rem;
+}
+
+.termination-body li {
+    margin-bottom: 0.8rem;
+}
+
+.termination-body li:last-child {
+    margin-bottom: 0;
+}
+
+.termination-card:hover .termination-body p,
+.termination-card:hover .termination-body ul {
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+/* Warranties Section Stles */
+.warranties-logo-container {
+  padding: 1rem 3.5rem; 
+  min-width: 280px; 
+  text-align: center;
+}
+
+.warranties-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  white-space: nowrap; 
+}
+
+
+/* Indemnification Section Styles */
+.indemnification-container {
+    max-width: 900px;
+    margin-top: 3rem;
+}
+
+.indemnification-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.indemnification-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+.indemnification-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 2.5rem 2rem;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+
+.indemnification-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, 
+        transparent, 
+        rgba(79, 28, 93, 0.2), 
+        rgba(95, 41, 115, 0.4), 
+        rgba(212, 105, 255, 0.2), 
+        transparent);
+    transition: left 0.6s ease;
+}
+
+.indemnification-card:hover::before {
+    left: 100%;
+}
+
+.indemnification-card:hover {
+    transform: translateY(-5px);
+    border-color: #d469ff;
+    box-shadow: 
+        0 10px 30px rgba(79, 28, 93, 0.3),
+        0 0 0 1px rgba(212, 105, 255, 0.1),
+        inset 0 0 20px rgba(212, 105, 255, 0.1);
+    background: linear-gradient(135deg, 
+        rgba(79, 28, 93, 0.1) 0%, 
+        rgba(95, 41, 115, 0.2) 50%, 
+        rgba(212, 105, 255, 0.1) 100%);
+}
+
+.indemnification-header {
+    text-align: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: -0.5rem !important;
+}
+
+.indemnification-header h3 {
+    font-size: 1.8rem;
+    background: linear-gradient(135deg, #e0e0e0 0%, #ffffff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.indemnification-body {
+    text-align: center;
+    margin-bottom: -1.3rem !important;
+}
+
+.indemnification-body p {
+    color: #cccccc;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin: 0;
+    transition: all 0.3s ease;
+}
+
+.indemnification-card:hover .indemnification-body p {
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+/* Miscellaneous Section Styles */
+.miscellaneous-container {
+    max-width: 900px;
+    margin-top: 3rem;
+}
+
+.miscellaneous-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.miscellaneous-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.miscellaneous-row:first-child {
+    grid-template-columns: 1fr;
+}
+
+.miscellaneous-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 2.5rem 2rem;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.miscellaneous-card.full-width {
+    grid-column: 1 / -1;
+}
+
+.miscellaneous-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, 
+        transparent, 
+        rgba(79, 28, 93, 0.2), 
+        rgba(95, 41, 115, 0.4), 
+        rgba(212, 105, 255, 0.2), 
+        transparent);
+    transition: left 0.6s ease;
+}
+
+.miscellaneous-card:hover::before {
+    left: 100%;
+}
+
+.miscellaneous-card:hover {
+    transform: translateY(-5px);
+    border-color: #d469ff;
+    box-shadow: 
+        0 10px 30px rgba(79, 28, 93, 0.3),
+        0 0 0 1px rgba(212, 105, 255, 0.1),
+        inset 0 0 20px rgba(212, 105, 255, 0.1);
+    background: linear-gradient(135deg, 
+        rgba(79, 28, 93, 0.1) 0%, 
+        rgba(95, 41, 115, 0.2) 50%, 
+        rgba(212, 105, 255, 0.1) 100%);
+}
+
+.miscellaneous-header {
+    text-align: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: -0.5rem !important;
+}
+
+.miscellaneous-header h3 {
+    font-size: 1.8rem;
+    background: linear-gradient(135deg, #e0e0e0 0%, #ffffff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.miscellaneous-body {
+    text-align: center;
+    margin-bottom: -1.3rem !important;
+}
+
+.miscellaneous-body p {
+    color: #cccccc;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin: 0;
+    transition: all 0.3s ease;
+}
+
+.miscellaneous-card:hover .miscellaneous-body p {
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+

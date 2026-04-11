@@ -1,0 +1,290 @@
+/* .content {
+    position: relative;
+    overflow: hidden;
+}
+
+.content::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #4f1c5d, #d469ff, #5f2973);
+    animation: shimmer 3s ease-in-out infinite;
+} */
+
+/* Start you styles from here(keep uppder styles as it is */
+
+.contentPage{
+    /* display: flex;
+      justify-content: space-evenly;
+    flex-wrap: wrap; */
+    margin-bottom: 5rem;
+}
+
+
+h1{
+     font-weight: bold;
+    /* font-size: 20rem; */
+    color: #d469ff;
+    text-align: center;
+     font-family: Poppins;
+        letter-spacing: 0.06;
+        line-height: 1.6;
+        font-size: 4.5rem;
+}
+p{
+    /* font-size: 4rem; */
+    color: white;
+     font-family: Poppins;
+        letter-spacing: 0.06;
+        line-height: 1.6;
+        padding-top: -1rem;
+        padding-bottom: 1rem;
+        font-size: 1.4rem;
+}
+
+
+/* About */
+
+.about{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+#aboutImage {
+    /* border: 0.3rem inset red; */
+    margin-right: -10rem;
+  border-radius: 3rem 7rem 3rem 3rem;
+  overflow: hidden;
+  
+  /* optional: width/height or max-width to control size */
+  /* e.g. max-width: 300px; */
+}
+
+#aboutImage img {
+  display: block;
+    background-size: cover;        
+    /* background-repeat: no-repeat;  */
+  height: auto;
+  border-radius: inherit;
+}
+#aboutContent{
+    width: 700px;
+    height: 330px;
+    text-align: center;
+    padding: 2rem;
+
+     /* border: 0.3rem inset purple; */
+     border-radius: 0rem 7rem 7rem 7rem;
+
+    /* background-color: #5f2973 ; */
+     background-image: linear-gradient(
+      to left top,
+      #5f2973 70%,
+      /* #FFFFFF  */
+       #d469ff
+     )
+}
+
+
+
+
+/* Mission */
+
+.missionContent{
+    width: 700px;
+    height: 300px;
+    text-align: center;
+    padding: 2rem;
+     margin-right: -22rem;
+    /* border: 0.3rem inset purple; */
+     border-radius: 7rem 0rem 7rem 7rem;
+
+    /* background-color: #5f2973 ; */
+     background-image: linear-gradient(
+      to left top,
+      #5f2973 70%,
+      /* #FFFFFF  */
+       #d469ff
+     )
+}
+
+.missionImage{
+    /* border:  0.3rem inset red; */
+    border-radius: 7rem 3rem 3rem 3rem;
+  overflow: hidden;
+  /* optional: width/height or max-width to control size */
+  /* e.g. max-width: 300px; */ 
+}
+
+.missionImage img {
+  display: block;
+  height: auto;
+  border-radius: inherit;
+}
+
+.mission{
+    margin-top: 4rem;
+    margin-bottom: 5rem ;
+    display: flex;
+    justify-content: space-around; 
+}
+
+
+
+/* Vision */
+
+
+
+.vision{
+
+    display: flex;
+    justify-content: space-around; 
+}
+
+.visionImage{
+    /* border:  0.3rem inset red; */
+     border-radius: 3rem 7rem 3rem 3rem;
+     margin-right: -22rem;
+  overflow: hidden;
+  /* optional: width/height or max-width to control size */
+  /* e.g. max-width: 300px; */ 
+}
+
+.visionImage img {
+  display: block;
+  height: auto;
+  border-radius: inherit;
+}
+
+
+.visionContent{
+     width: 700px;
+    height: 200px;
+    text-align: center;
+    padding: 2rem;
+     /* border: 0.3rem inset purple; */
+      border-radius: 0rem 7rem 7rem 7rem;
+
+    /* background-color: #5f2973 ; */
+     background-image: linear-gradient(
+      to left top,
+      #5f2973 70%,
+      /* #FFFFFF  */
+       #d469ff
+     )
+}
+
+
+
+
+
+/* Vidion Section  */
+
+
+/* Section & title */
+.objectives-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem;
+  margin-top: 7rem;
+  text-align: center;
+  border: 0.1rem inset #5f2973 ;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #6c2bd9;  /* purple / accent color — adjust as needed */
+}
+
+/* Grid container */
+.objectives-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+/* Card style */
+.objective-card {
+  /* background: white; */
+  background-image: linear-gradient(
+    to left top,
+      #5f2973 70%,
+      /* #FFFFFF  */
+       #d469ff
+  );
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.objective-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.icon-container {
+  margin-top: -3rem;
+  width: 60px;
+  height: 60px;
+  margin-bottom: 1rem;
+}
+
+.icon-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+   border-radius: 3rem; 
+}
+
+.card-title {
+  text-transform: capitalize;
+ color: white;
+  font-size: 1.75rem;
+  margin-bottom: 0.75rem;
+  /* color: #333; */
+}
+
+.card-text {
+  font-size: 1.25rem;
+  color: white
+}
+
+/* Media queries for responsiveness */
+@media (max-width: 1024px) {
+  .objectives-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .objectives-grid {
+    grid-template-columns: 1fr;
+  }
+  .section-title {
+    font-size: 2rem;
+  }
+  .objective-card {
+    padding: 1.25rem;
+    border-radius: 1rem;
+  }
+  .card-title {
+    font-size: 1.1rem;
+    text-transform: capitalize;
+
+  }
+  .card-text {
+    font-size: 0.9rem;
+  }
+}
+
